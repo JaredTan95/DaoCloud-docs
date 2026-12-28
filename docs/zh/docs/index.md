@@ -247,6 +247,10 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
             <span class="tf-arch-card-title">ClawOS</span>
             <span class="tf-arch-card-tip">多智能体运行与治理</span>
           </a>
+          <a class="tf-arch-card tf-arch-card--model" href="drun/sanddock/">
+            <span class="tf-arch-card-title">沙箱管理</span>
+            <span class="tf-arch-card-tip">隔离运行智能体代码</span>
+          </a>
         </div>
       </div>
       <div class="tf-arch-arrow">▲</div>
@@ -474,6 +478,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
     ---
 
     - [ClawOS](drun/clawos/intro/)
+    - [沙箱管理](drun/sanddock/index.md)
     - [AI Lab](drun/baize/intro/)
     - [AI 应用](tf/dak/)
     - [大模型服务平台](tf/hydra/intro/)
@@ -534,6 +539,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
   <div class="doc-marquee__track doc-marquee__track--rev">
     <div class="doc-marquee__group doc-marquee__group--ai">
       <a class="doc-marquee__chip" href="drun/clawos/intro/"><span class="doc-marquee__dot"></span>ClawOS</a>
+      <a class="doc-marquee__chip" href="drun/sanddock/"><span class="doc-marquee__dot"></span>沙箱管理</a>
       <a class="doc-marquee__chip" href="drun/baize/intro/"><span class="doc-marquee__dot"></span>AI Lab</a>
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI 应用</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>大模型服务平台</a>
@@ -548,6 +554,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
     </div>
     <div class="doc-marquee__group doc-marquee__group--ai" aria-hidden="true">
       <a class="doc-marquee__chip" href="drun/clawos/intro/"><span class="doc-marquee__dot"></span>ClawOS</a>
+      <a class="doc-marquee__chip" href="drun/sanddock/"><span class="doc-marquee__dot"></span>沙箱管理</a>
       <a class="doc-marquee__chip" href="drun/baize/intro/"><span class="doc-marquee__dot"></span>AI Lab</a>
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI 应用</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>大模型服务平台</a>

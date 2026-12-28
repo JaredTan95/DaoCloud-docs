@@ -68,6 +68,10 @@ d.run leverages the world's top-three Kubernetes scheduling technology and core 
         <span class="tf-arch-card-title">ClawOS</span>
         <span class="tf-arch-card-tip">Multi-agent runtime and governance</span>
       </a>
+      <a class="tf-arch-card tf-arch-card--model" href="sanddock/">
+        <span class="tf-arch-card-title">Sandbox</span>
+        <span class="tf-arch-card-tip">Isolated code execution for agents</span>
+      </a>
     </div>
   </div>
   <div class="tf-arch-arrow">▲</div>

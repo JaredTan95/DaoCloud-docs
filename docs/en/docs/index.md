@@ -241,6 +241,10 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
             <span class="tf-arch-card-title">ClawOS</span>
             <span class="tf-arch-card-tip">Multi-agent runtime and governance</span>
           </a>
+          <a class="tf-arch-card tf-arch-card--model" href="drun/sanddock/">
+            <span class="tf-arch-card-title">Sandbox</span>
+            <span class="tf-arch-card-tip">Isolated code execution for agents</span>
+          </a>
         </div>
       </div>
       <div class="tf-arch-arrow">▲</div>
@@ -467,6 +471,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
     ---
 
     - [ClawOS](drun/clawos/intro/)
+    - [Sandbox](drun/sanddock/index.md)
     - [AI Lab](drun/baize/intro/)
     - [AI Apps](tf/dak/)
     - [LLM Studio](tf/hydra/intro/)
@@ -523,6 +528,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
   <div class="doc-marquee__track doc-marquee__track--rev">
     <div class="doc-marquee__group doc-marquee__group--ai">
       <a class="doc-marquee__chip" href="drun/clawos/intro/"><span class="doc-marquee__dot"></span>ClawOS</a>
+      <a class="doc-marquee__chip" href="drun/sanddock/"><span class="doc-marquee__dot"></span>Sandbox</a>
       <a class="doc-marquee__chip" href="drun/baize/intro/"><span class="doc-marquee__dot"></span>AI Lab</a>
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI Apps</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>LLM Studio</a>
@@ -537,6 +543,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
     </div>
     <div class="doc-marquee__group doc-marquee__group--ai" aria-hidden="true">
       <a class="doc-marquee__chip" href="drun/clawos/intro/"><span class="doc-marquee__dot"></span>ClawOS</a>
+      <a class="doc-marquee__chip" href="drun/sanddock/"><span class="doc-marquee__dot"></span>Sandbox</a>
       <a class="doc-marquee__chip" href="drun/baize/intro/"><span class="doc-marquee__dot"></span>AI Lab</a>
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI Apps</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>LLM Studio</a>
